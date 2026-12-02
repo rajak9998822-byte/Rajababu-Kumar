@@ -1,0 +1,45 @@
+name: Build AI DROK Android APK
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+
+      - name: Copy Web Files into Android Assets
+        run: |
+          mkdir -p android/app/src/main/assets/web
+          cp -r web/* android/app/src/main/assets/web/
+
+      - name: Setup Gradle & Build Debug APK
+        uses: gradle/actions/setup-gradle@v3
+
+      - name: Assemble APK
+        working-directory: ./android
+        run: gradle assembleDebug
+
+      - name: Upload AI DROK APK Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: AI-DROK-Debug-APK
+          path: android/app/build/outputs/apk/debug/app-debug.apk
+```[span_0](start_span)[span_0](end_span)
+
+---
+
+### इसके बाद क्या करें:
+1. ऊपर दाईं तरफ हरे रंग के **Commit changes...** बटन पर क्लिक करें और फाइल सेव कर दें।
+2. अब ऊपर **Actions** टैब पर क्लिक करें — वहाँ **Build AI DROK Android APK** नाम से APK बनना शुरू हो जाएगा।
+3. जब हरा टिक (✅) आ जाए, तो उस पर क्लिक करके नीचे **Artifacts** से `AI-DROK-Debug-APK` डाउनलोड कर लें।[span_1](start_span)[span_1](end_span)
