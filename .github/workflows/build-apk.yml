@@ -35,6 +35,10 @@ jobs:
         with:
           name: AI-DROK-Debug-APK
           path: android/app/build/outputs/apk/debug/app-debug.apk
-```[span_2](start_span)[span_2](end_span)
+```[span_1](start_span)[span_1](end_span)
 
-http://googleusercontent.com/lmdx_content/WAMyxVziARiiOyzSmkuaPNJzxfTfDmTmHsniiOlnDxgOYXAARnpkRvvjFeNWxKSxFAopbqAhahiuAeQcNZymsXgeyduFUoOwXnqjIkCEWVXxJwyBfoiTgdlYTPfVvDBgYXEIhJnTUCZwMwAsSgRqciBUJlhgQsQFuJIurXdpdfOyGgJfXEsKgeWZkNJCLtfBGckgwIrgSaajsNNtcmwrzzYeVZqobBLBWRGGVYlDlHBpvhqTCsZDSJwgdmMrPphNvXOtqVnjsKSoyNworXHQrodmvWurHYrfscxmplwkmsyRrIwFcULNaZQbSjvmgqZCKFcBArbFtPhebqFmjgrnhCwORDfjPaMgtRubtzjCZxCenucwReNgPtlqXJwAglCVhrvFD4996
+---
+
+### पेस्ट करने के बाद क्या करें:
+1. GitHub पर पेस्ट करने के बाद एक बार सबसे नीचे जाकर चेक कर लें कि आखिरी लाइन `path: android/app/build/outputs/apk/debug/app-debug.apk` ही हो (उसके नीचे कुछ भी न जुड़ा हो)[span_2](start_span)[span_2](end_span)।
+2. ऊपर दाईं तरफ़ **Commit changes...** पर क्लिक करके सेव कर दें[span_3](start_span)[span_3](end_span)।
