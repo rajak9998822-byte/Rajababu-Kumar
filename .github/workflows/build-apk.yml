@@ -35,4 +35,3 @@ jobs:
         with:
           name: AI-DROK-Debug-APK
           path: android/app/build/outputs/apk/debug/app-debug.apk
-```[span_1](start_span)[span_1](end_span)
