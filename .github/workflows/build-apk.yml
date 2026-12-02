@@ -35,11 +35,6 @@ jobs:
         with:
           name: AI-DROK-Debug-APK
           path: android/app/build/outputs/apk/debug/app-debug.apk
-```[span_0](start_span)[span_0](end_span)
+```[span_2](start_span)[span_2](end_span)
 
----
-
-### इसके बाद क्या करें:
-1. ऊपर दाईं तरफ हरे रंग के **Commit changes...** बटन पर क्लिक करें और फाइल सेव कर दें।
-2. अब ऊपर **Actions** टैब पर क्लिक करें — वहाँ **Build AI DROK Android APK** नाम से APK बनना शुरू हो जाएगा।
-3. जब हरा टिक (✅) आ जाए, तो उस पर क्लिक करके नीचे **Artifacts** से `AI-DROK-Debug-APK` डाउनलोड कर लें।[span_1](start_span)[span_1](end_span)
+http://googleusercontent.com/lmdx_content/WAMyxVziARiiOyzSmkuaPNJzxfTfDmTmHsniiOlnDxgOYXAARnpkRvvjFeNWxKSxFAopbqAhahiuAeQcNZymsXgeyduFUoOwXnqjIkCEWVXxJwyBfoiTgdlYTPfVvDBgYXEIhJnTUCZwMwAsSgRqciBUJlhgQsQFuJIurXdpdfOyGgJfXEsKgeWZkNJCLtfBGckgwIrgSaajsNNtcmwrzzYeVZqobBLBWRGGVYlDlHBpvhqTCsZDSJwgdmMrPphNvXOtqVnjsKSoyNworXHQrodmvWurHYrfscxmplwkmsyRrIwFcULNaZQbSjvmgqZCKFcBArbFtPhebqFmjgrnhCwORDfjPaMgtRubtzjCZxCenucwReNgPtlqXJwAglCVhrvFD4996
